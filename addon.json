@@ -1,0 +1,17 @@
+{
+  "id": "calm-down",
+  "name": "Calm Down",
+  "version": "0.3.0",
+  "description": "Ein ruhiger Neon-Hinweis, wenn sich dein Puls um den eingestellten Prozentsatz verändert.",
+  "author": "Woodryda",
+  "permissions": ["heartRate", "overlay"],
+  "network": [],
+  "overlay": { "width": 360, "height": 150 },
+  "settings": [
+    { "key": "percent", "type": "number", "label": "Veränderung (%)", "default": 20, "min": 1, "max": 200, "help": "Vergleich mit dem Durchschnitt der vorherigen Messwerte im Vergleichszeitraum." },
+    { "key": "windowSeconds", "type": "number", "label": "Vergleichszeitraum (Sekunden)", "default": 30, "min": 10, "max": 120, "help": "Nach dem Start oder einer Messpause werden zunächst 10 Sekunden Pulsdaten gesammelt." },
+    { "key": "direction", "type": "select", "label": "Erkennen", "default": "Beide Richtungen", "options": ["Beide Richtungen", "Nur Anstieg", "Nur Abfall"] },
+    { "key": "duration", "type": "number", "label": "Hinweis anzeigen (Sekunden)", "default": 10, "min": 4, "max": 30 },
+    { "key": "cooldown", "type": "number", "label": "Pause zwischen Hinweisen (Sekunden)", "default": 60, "min": 15, "max": 600 }
+  ]
+}
