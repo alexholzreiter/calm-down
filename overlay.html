@@ -3,14 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calm Down</title>
+  <title>Box Breathing</title>
   <link rel="stylesheet" href="overlay.css">
 </head>
 <body>
-  <div id="notice" class="notice" role="status" aria-live="polite" hidden>
-    <div class="orb"><span>≈</span></div>
-    <div class="copy"><div class="eyebrow">CALM DOWN <span>●</span></div><h1>Einmal durchatmen.</h1><p>Schultern locker. Du hast das.</p><div id="details" class="details"></div></div>
-    <div class="breath"></div>
+  <div id="breathing" class="breathing" hidden>
+    <main class="card">
+      <div class="edge edge-top"><span id="progress-0"></span></div>
+      <div class="edge edge-right"><span id="progress-1"></span></div>
+      <div class="edge edge-bottom"><span id="progress-2"></span></div>
+      <div class="edge edge-left"><span id="progress-3"></span></div>
+
+      <div class="content">
+        <div class="eyebrow">BOX BREATHING</div>
+        <div id="orb" class="orb" aria-hidden="true"></div>
+        <div id="instruction" class="instruction" aria-live="polite">Einatmen</div>
+        <div id="countdown" class="countdown" aria-hidden="true">4</div>
+        <div id="cue" class="cue">Langsam durch die Nase</div>
+        <div id="round" class="round">Runde 1</div>
+      </div>
+    </main>
   </div>
   <script src="overlay.js"></script>
 </body>

@@ -1,38 +1,46 @@
-# Calm Down
+# Box Breathing
 
-**Calm Down** ist ein Add-on für HypeRate Desktop. Wenn sich dein Puls gegenüber dem
-Durchschnitt der vorherigen Messwerte um den eingestellten Prozentsatz verändert, erscheint
-im Overlay ein ruhiger Neon-Hinweis zum Durchatmen.
+**Box Breathing** erkennt einen einstellbaren Pulsanstieg gegenüber den vorherigen Messwerten
+und startet dann eine geführte quadratische Atmung: Einatmen, Halten, Ausatmen und erneut
+Halten. Der Fortschritt läuft im Uhrzeigersinn an den vier Rändern einer kompakten Karte
+entlang. In ihrer Mitte zeigt eine klare Anweisung, was gerade zu tun ist und wie viele
+Sekunden noch bleiben.
 
 ## Berechtigungen und Netzwerkzugriff
 
-- `heartRate`: Liest die aktuelle Herzfrequenz, um die prozentuale Veränderung zu erkennen.
-- `overlay`: Zeigt den Warnhinweis im HypeRate-Overlay an.
-- Netzwerkzugriff: keiner. Das Add-on sendet keine Herzfrequenzdaten an externe Dienste.
+- `heartRate`: Vergleicht den aktuellen Puls mit dem Durchschnitt der vorherigen Messwerte.
+- `overlay`: Zeigt die kompakte Atemkarte im normalen Overlay an.
+- Netzwerkzugriff: keiner. Das Add-on sendet keine Daten an externe Dienste.
 
 ## Einstellungen
 
-- **Veränderung (%)**: Prozentuale Abweichung, ab der der Hinweis erscheint.
-- **Vergleichszeitraum (Sekunden)**: Zeitraum, aus dessen vorherigen Messwerten der Durchschnitt gebildet wird.
-- **Erkennen**: Reagiert auf Anstieg und Abfall oder nur auf eine der beiden Richtungen.
-- **Hinweis anzeigen (Sekunden)**: Anzeigedauer des Warnhinweises.
-- **Pause zwischen Hinweisen (Sekunden)**: Mindestabstand zwischen zwei Hinweisen.
+- **Pulsanstieg (%)**: Prozentuale Erhöhung, ab der die Atemübung startet.
+- **Vergleichszeitraum (Sekunden)**: Zeitraum für den vorherigen Pulsdurchschnitt.
+- **Atemrunden**: Anzahl vollständiger Box-Breathing-Runden pro Start.
+- **Pause bis zum nächsten Start (Sekunden)**: Mindestabstand zwischen zwei Übungen.
+- **Einatmen (Sekunden)**: Dauer der Einatmung.
+- **Halten nach Einatmen (Sekunden)**: Erste Haltephase.
+- **Ausatmen (Sekunden)**: Dauer der Ausatmung.
+- **Halten nach Ausatmen (Sekunden)**: Zweite Haltephase.
+- **Farbe**: Farbe des Kantentimers und der hervorgehobenen Phase.
 
-Nach dem Start oder einer Messpause sammelt das Add-on zunächst zehn Sekunden lang
-Vergleichsdaten. Eine Hysterese verhindert wiederholte Hinweise, wenn der Puls nahe am
-eingestellten Grenzwert schwankt.
+Die klassische Atemeinstellung ist 4–4–4–4 Sekunden. Nach dem Start oder einer längeren
+Messpause sammelt das Add-on zunächst zehn Sekunden Vergleichsdaten.
 
 ## Ausprobieren
 
-1. Öffne in HypeRate Desktop unter **Integrationen** die Kachel **Calm Down**.
+1. Öffne in [HypeRate Desktop](https://www.hyperate.io) unter **Integrationen** die Kachel **Box Breathing**.
 2. Aktiviere das Add-on und bestätige die Berechtigungen.
-3. Schalte das HypeRate-Overlay ein.
+3. Schalte das normale Overlay ein.
 4. Starte unter **Try it out** den Test **Heart rate rises**.
 
-Mit den Standardeinstellungen erscheint nach der anfänglichen Vergleichsphase ein kleiner
-Neon-Hinweis mit „Einmal durchatmen“. Du kannst das Hinweisfenster wie das normale
-Herzfrequenz-Widget an die gewünschte Stelle ziehen.
+Mit der Standardgrenze von 20 % löst der simulierte Pulsanstieg die Übung aus. Am Kartenrand
+läuft oben **Einatmen**, rechts **Halten**, unten **Ausatmen** und links die zweite
+**Halten**-Phase ab. Die Karte kann wie das Herzfrequenz-Widget an die gewünschte Stelle
+gezogen und in der Größe angepasst werden.
 
 ## Lizenz
 
 Veröffentlicht unter der [MIT-Lizenz](LICENSE).
+
+Made for [HypeRate Desktop](https://www.hyperate.io), your heart rate in games and streams.
