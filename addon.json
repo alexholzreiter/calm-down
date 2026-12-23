@@ -1,7 +1,7 @@
 {
   "id": "calm-down",
   "name": "Box Breathing",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Startet bei einem einstellbaren Pulsanstieg eine kompakte Box-Atmung mit Kartentimer.",
   "author": "Woodryda",
   "permissions": ["heartRate", "overlay"],
